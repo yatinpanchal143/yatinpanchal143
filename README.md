@@ -1,11 +1,11 @@
 # Yatin Panchal
 
-## What I am building
-I design and test my own Android accessibility apps. They are in active development in private repositories and will be shared here when they are ready.
-## More about me
+An author from Gujarat, India, with a visual impairment, holding a Bachelor of Arts in English Literature from the University of Gujarat.
 
-I write in Gujarati, Hindi and English. Away from the screen, I swim and sing.
-## Elsewhere
+I am passionate about crafting compelling articles, poetry and song lyrics, driven by my fascination with the curiosity and mysteries of the human brain.
 
-[Snapchat: yatinpanchal143](https://www.snapchat.com/add/yatinpanchal143) · [Telegram: youthful143](https://t.me/youthful143)
- · [Facebook](https://www.facebook.com/Yatin.panchal143)
+My enthusiasm centres first on advocating for accessibility, followed by exploring artificial intelligence and cybersecurity.
+
+My hobbies include singing, reading, listening to music, watching movies, swimming, helping people, conversations with strangers, playing with children, and research that brings ideas to life.
+
+Elsewhere: Snapchat, Telegram and Facebook.
