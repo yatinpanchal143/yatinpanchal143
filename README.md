@@ -1,11 +1,9 @@
 # Yatin Panchal
 
-An author from Gujarat, India, with a visual impairment, holding a Bachelor of Arts in English Literature from the University of Gujarat.
+I have a visual impairment and hold a Bachelor of Arts in English Literature from the University of Gujarat.
 
-I am passionate about crafting compelling articles, poetry and song lyrics, driven by my fascination with the curiosity and mysteries of the human brain.
-
-My enthusiasm centres first on advocating for accessibility, followed by exploring artificial intelligence and cybersecurity.
+What draws me is the curiosity and mysteries of the human brain.
 
 My hobbies include singing, reading, listening to music, watching movies, swimming, helping people, conversations with strangers, playing with children, and research that brings ideas to life.
 
-Elsewhere: Snapchat, Telegram and Facebook.
+Elsewhere: [Snapchat](https://www.snapchat.com/add/yatinpanchal143) · [Telegram](https://t.me/youthful143) · [Facebook](https://www.facebook.com/share/1MrMcHMyEv/)
