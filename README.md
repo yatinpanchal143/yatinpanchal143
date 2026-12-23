@@ -1,6 +1,6 @@
 # Yatin Panchal
 
-I have a visual impairment and hold a Bachelor of Arts with Honours in English Literature, with Psychology as my second subject, from the University of Gujarat.
+I have a visual impairment and hold a Bachelor of Arts from the University of Gujarat, where I took English Literature as my honours subject and Psychology as my second subject.
 
 What draws me is the curiosity and mysteries of the human brain, and that is why I read philosophy and psychology.
 
